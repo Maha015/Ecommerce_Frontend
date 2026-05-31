@@ -1,7 +1,7 @@
 // src/services/api.js - Unified E-Commerce API Service with Admin Dashboard
 import axios from 'axios';
 
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://ecommerce-db-backend-b4xf.onrender.com';
+const API_BASE_URL = process.env.REACT_APP_API_URL || 'https://ecommerce-database-backend-ph8i.onrender.com';
 
 class ApiService {
   constructor() {
